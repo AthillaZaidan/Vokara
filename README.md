@@ -1,5 +1,9 @@
 # SHIBAINU @ UC HACKFEST 2026
 
+## Architecture
+
+![Vokara Architecture](assets/architecture.svg)
+
 ## Quick Commands
 
 0. Concurrent Running
